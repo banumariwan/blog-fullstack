@@ -60,7 +60,7 @@ MIDDLEWARE = [
 
 AUTH_USER_MODEL = "accounts.CustomUser"
 
-CORS_ALLOWED_ORIGINS = ["http://localhost:3000"]
+CORS_ALLOWED_ORIGINS = ["http://localhost:3001"]
 
 ROOT_URLCONF = "blog_project.urls"
 
